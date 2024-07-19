@@ -1,0 +1,23 @@
+android_library {
+    name: "glide_4.16",
+    srcs: [
+        "library/src/**/*.java",
+        "third_party/disklrucache/src/**/*.java",
+        "third_party/gif_decoder/src/**/*.java",
+        "third_party/gif_encoder/src/**/*.java",
+    ],
+    resource_dirs: [
+        "library/src/main/res",
+    ],
+    manifest: "library/src/main/AndroidManifest.xml",
+    static_libs: [
+        "androidx.fragment_fragment",
+        "androidx.appcompat_appcompat",
+        "androidx.coordinatorlayout_coordinatorlayout",
+        "androidx.lifecycle_lifecycle-runtime",
+        "androidx.recyclerview_recyclerview",
+        "androidx.exifinterface_exifinterface",
+        "androidx.legacy_legacy-support-v4",
+    ],
+    sdk_version: "current",
+}
